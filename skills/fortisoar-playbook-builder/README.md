@@ -6,7 +6,7 @@ investigations, IOC enrichment, phishing analysis, threat hunting,
 FortiSIEM / FortiAnalyzer queries, response actions, client approval links and
 PDF / HTML / Excel / CSV reports.
 
-Author: **Jimit Patel** · Version 1.1.4 · See `reference/changelog.md` for history.
+Author: **Jimit Patel** · Version 1.1.5 · See `reference/changelog.md` for history.
 
 ## Why it exists
 
@@ -24,7 +24,7 @@ happened on a real appliance, and each mechanical one is a step in
 | `SKILL.md` | The instructions the agent follows — start here |
 | `reference/` | Schema, step types, conventions, triggers, connector behaviour (FortiGuard, VirusTotal, CrowdStrike, FortiSIEM, email ingestion, WinRM), 44 documented pitfalls, reports |
 | `reference/validation-checklist.md` | Every check a playbook must pass before delivery, with ERROR / WARN / INFO severity |
-| `reference/fortisiem_event_attributes_1.txt`, `_2.txt` | About 7,000 FortiSIEM attribute names, as CSV text |
+| `reference/fortisiem_event_attributes.txt` | About 7,000 FortiSIEM attribute names, one per line. The full list with display names, types and descriptions is in the [tools repository](https://github.com/git-Jimit/fortisoar-playbook-tools) |
 | `examples/` | A verified reference playbook and two real-world samples |
 
 ## The validator, the config extractor and the PDF engine

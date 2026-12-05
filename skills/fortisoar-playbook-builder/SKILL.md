@@ -2,7 +2,7 @@
 name: "fortisoar-playbook-builder"
 description: Build, modify and review FortiSOAR playbooks as complete, importable JSON exports. Use this skill whenever the user wants a FortiSOAR playbook, workflow or automation — alert triage, incident response, investigation, IOC enrichment, phishing analysis, threat hunting, FortiSIEM or FortiAnalyzer queries, block/isolate response actions, client approval links (manual input), or PDF, HTML, Excel or CSV reports — even if they describe the logic in plain language without saying "playbook". Also use it to extend, debug, validate or review an existing FortiSOAR playbook export, to adapt a playbook for another client or tenant, or to wire sub-playbooks together.
 metadata:
-  version: "1.1.4"
+  version: "1.1.5"
   author: Jimit Patel
 ---
 
@@ -194,7 +194,7 @@ reasonable default can be inferred, proceed and state the assumption.
 A field that exists but is never filled produces a check that returns nothing
 and looks clean — this has silently disabled detections for months.
 
-- **FortiSIEM:** grep `reference/fortisiem_event_attributes_*.txt` (both parts)
+- **FortiSIEM:** grep `reference/fortisiem_event_attributes.txt` (one name per line)
   to confirm the **name**, then `reference/verified-attributes.md` to confirm the event type
   actually **populates** it.
 - **Any other source:** check the path against the real sample; for FortiAnalyzer
@@ -399,7 +399,7 @@ asks to extend one of them.
 | `reference/email-ingestion.md` | any phishing or email playbook — what an IMAP / Exchange email alert holds, its Source values, and Exchange connector setup |
 | `reference/winrm-edl.md` | updating a firewall EDL text file on a Windows server through WinRM |
 | `reference/verified-attributes.md` | before filtering or grouping on a FortiSIEM attribute |
-| `reference/fortisiem_event_attributes_1.txt`, `_2.txt` | ~7,000 FortiSIEM attribute names, split alphabetically (`*`–`maxMatches`, `maxMemUtil`–`zoneName`) — grep both, do not load them |
+| `reference/fortisiem_event_attributes.txt` | ~7,000 FortiSIEM attribute names, one per line — grep it, do not load it |
 | `reference/investigation-pattern.md` | investigate / triage use cases — detect, pivot, enrich, report |
 | `reference/reports.md` | PDF, HTML, Excel, CSV or other file output, and delivering it |
 | `reference/changelog.md` | release notes and a summary of how the rules were measured |

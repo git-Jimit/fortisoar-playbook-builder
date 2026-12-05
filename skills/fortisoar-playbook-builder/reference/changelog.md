@@ -2,7 +2,21 @@
 
 Newest first. Each entry records what was measured, not only what changed.
 
-## 1.1.4 — no install commands in the plugin (unreleased)
+## 1.1.5 — under the directory's 500 KiB text limit (2026-12-05)
+
+- The plugin directory accepts at most 500 KiB of text from organizations that
+  aren't Verified. 1.1.4 held 696 KiB, of which the two FortiSIEM attribute
+  files were 337 KiB.
+- `fortisiem_event_attributes_1.txt` and `_2.txt` are replaced by one
+  `fortisiem_event_attributes.txt` with the same 7,030 attribute names, one per
+  line (100 KiB). Grepping it confirms a name is valid, as before.
+- The full list, with display names, value types and descriptions, moved to
+  `fortisiem_event_attributes.csv` in the tools repository
+  (https://github.com/git-Jimit/fortisoar-playbook-tools). `verified-attributes.md` now says how to map a display name
+  without it.
+- The plugin now holds about 460 KiB of text.
+
+## 1.1.4 — no install commands in the plugin (2026-11-26)
 
 - The plugin directory now asks plugins from organizations that aren't
   Verified to leave download-and-run commands out of their files, documentation

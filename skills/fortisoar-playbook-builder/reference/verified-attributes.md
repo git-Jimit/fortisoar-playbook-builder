@@ -1,6 +1,6 @@
 # Verified Attributes — what these event types actually populate
 
-`fortisiem_event_attributes_1.txt` / `_2.txt` prove an attribute **name is valid**. It does not prove the parser **fills it in** for a given event type. Those are different, and confusing them is the most common cause of a detection that returns nothing and looks clean.
+`fortisiem_event_attributes.txt` proves an attribute **name is valid**. It does not prove the parser **fills it in** for a given event type. Those are different, and confusing them is the most common cause of a detection that returns nothing and looks clean.
 
 Everything below was confirmed against raw events from a live instance. Treat it as ground truth for these event types, and as a warning for every other: **assume nothing, verify before you filter on it.**
 
@@ -110,6 +110,6 @@ eventType = "<the event type>" AND (customer = "<Org>")
 ```
 Display the attributes you intend to use, plus `COUNT(*)`. One row over 7 days is enough.
 
-FortiSIEM's event detail view lists every parsed field with its **display name** (`DNS Initiator IP`, `Source Host Name`, `Command and Control Host Name`). Map those to attribute names via the CSV — the display name is what appears in the UI, the attribute name is what goes in a query.
+FortiSIEM's event detail view lists every parsed field with its **display name** (`DNS Initiator IP`, `Source Host Name`, `Command and Control Host Name`). Map those to attribute names — the display name is what appears in the UI, the attribute name is what goes in a query. The name is often an abbreviated camelCase form of the display name (`Source Host Name` → `srcName`, `DNS Initiator IP` → `DNSInitiatorIP`, `Command and Control Host Name` → `cncName`), so guessing is unreliable: grep `fortisiem_event_attributes.txt` for candidates, and confirm with the user. The full list with display names, types and descriptions is `fortisiem_event_attributes.csv` in the [tools repository](https://github.com/git-Jimit/fortisoar-playbook-tools); if the user has it, ask them to look the display name up there, or to run a query that displays the attribute.
 
 If a field you need is absent from the parsed list, it is a coverage gap. Say so and record it, rather than shipping a detection that cannot fire.

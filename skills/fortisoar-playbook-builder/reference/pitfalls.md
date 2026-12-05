@@ -106,7 +106,7 @@ Confirmed examples on one instance:
 | `Trellix-domain-match` | `hostName` | `srcName`, `cncName`, `signatureName` |
 | `PH_OSQUERY_WIN_POWERSHELL_BAD_PARENT` | `procName`, `parentProcName`, `user` | — detail is unparsed |
 
-**Check:** before using an attribute, ask the user to run one query displaying it, over 7 days, and confirm it comes back populated. The attributes CSV proves a name is valid, not that it is filled in.
+**Check:** before using an attribute, ask the user to run one query displaying it, over 7 days, and confirm it comes back populated. The attribute names list proves a name is valid, not that it is filled in.
 
 **A blank column in a result is a finding, not cosmetic.** In one case the security query grouped on `hostName` (blank) and never requested `signatureName` — so `Backdoor.SUNBURST.DNS` was reported as "an endpoint protection event".
 
