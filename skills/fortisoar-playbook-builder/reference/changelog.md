@@ -2,6 +2,13 @@
 
 Newest first. Each entry records what was measured, not only what changed.
 
+## 1.1.6 — clearer scope in the description (2026-12-05)
+
+- The skill description now says when not to use it: FortiSOAR connector
+  development, other SOAR platforms (Splunk SOAR, Cortex XSOAR, Falcon Fusion),
+  and FortiSIEM rules or parsers outside a playbook. Claude picks the skill
+  only for FortiSOAR playbook work.
+
 ## 1.1.5 — under the directory's 500 KiB text limit (2026-12-05)
 
 - The plugin directory accepts at most 500 KiB of text from organizations that
