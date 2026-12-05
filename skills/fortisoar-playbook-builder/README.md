@@ -1,4 +1,4 @@
-# FortiSOAR Playbook Builder
+# FortiSOAR Playbook Builder by Jimit Patel (unofficial)
 
 An agent skill that builds, modifies and reviews **FortiSOAR playbooks** as
 complete, importable JSON exports — alert triage, incident response,
@@ -6,7 +6,7 @@ investigations, IOC enrichment, phishing analysis, threat hunting,
 FortiSIEM / FortiAnalyzer queries, response actions, client approval links and
 PDF / HTML / Excel / CSV reports.
 
-Author: **Jimit Patel** · Version 1.1.6 · See `reference/changelog.md` for history.
+Author: **Jimit Patel** · Version 1.1.7 · See `reference/changelog.md` for history.
 
 ## Why it exists
 

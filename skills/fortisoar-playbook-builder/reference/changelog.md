@@ -2,6 +2,15 @@
 
 Newest first. Each entry records what was measured, not only what changed.
 
+## 1.1.7 — the maker in the name (2026-12-05)
+
+- The plugin directory asks that a plugin named after another company's
+  product shows who makes it. The display name is now "FortiSOAR Playbook
+  Builder by Jimit Patel", and both READMEs say the plugin is unofficial. The
+  plugin's id (`fortisoar-playbook-builder`) is unchanged, so installs and
+  links keep working.
+- 1.1.5 passed the directory's 500 KiB text check.
+
 ## 1.1.6 — clearer scope in the description (2026-12-05)
 
 - The skill description now says when not to use it: FortiSOAR connector

@@ -1,4 +1,4 @@
-# FortiSOAR Playbook Builder — Claude Skill
+# FortiSOAR Playbook Builder by Jimit Patel — Claude Skill (unofficial)
 
 A Claude skill that builds, modifies and reviews **FortiSOAR playbooks** as
 complete, importable JSON exports — alert triage, incident response,
