@@ -2,6 +2,15 @@
 
 Newest first. Each entry records what was measured, not only what changed.
 
+## 1.1.8 — no images in the plugin (2026-12-08)
+
+- The plugin directory refused 1.1.7 because its automated review cannot
+  check images, and asks plugins to leave out images they do not need. The
+  plugin's only image, its icon, was not used by the plugin
+  itself (the directory keeps its own copy of the listing icon), so it is
+  removed. The plugin now holds only Markdown, JSON, text and the license.
+- 1.1.7 cleared the display-name finding.
+
 ## 1.1.7 — the maker in the name (2026-12-05)
 
 - The plugin directory asks that a plugin named after another company's

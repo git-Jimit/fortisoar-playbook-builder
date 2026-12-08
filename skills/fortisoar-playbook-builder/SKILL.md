@@ -2,7 +2,7 @@
 name: "fortisoar-playbook-builder"
 description: Build, modify and review FortiSOAR playbooks as complete, importable JSON exports. Use this skill whenever the user wants a FortiSOAR playbook, workflow or automation — alert triage, incident response, investigation, IOC enrichment, phishing analysis, threat hunting, FortiSIEM or FortiAnalyzer queries, block/isolate response actions, client approval links (manual input), or PDF, HTML, Excel or CSV reports — even if they describe the logic in plain language without saying "playbook". Also use it to extend, debug, validate or review an existing FortiSOAR playbook export, to adapt a playbook for another client or tenant, or to wire sub-playbooks together. Do not use it to build or change FortiSOAR connectors (connector code, info.json, .tgz packages), for other SOAR platforms such as Splunk SOAR, Cortex XSOAR or Falcon Fusion, or for FortiSIEM rules and parsers outside a playbook.
 metadata:
-  version: "1.1.7"
+  version: "1.1.8"
   author: Jimit Patel
 ---
 
