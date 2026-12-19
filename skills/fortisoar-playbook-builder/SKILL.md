@@ -2,7 +2,7 @@
 name: "fortisoar-playbook-builder"
 description: Build, modify and review FortiSOAR playbooks as complete, importable JSON exports. Use this skill whenever the user wants a FortiSOAR playbook, workflow or automation — alert triage, incident response, investigation, IOC enrichment, phishing analysis, threat hunting, FortiSIEM or FortiAnalyzer queries, block/isolate response actions, client approval links (manual input), or PDF, HTML, Excel or CSV reports — even if they describe the logic in plain language without saying "playbook". Also use it to extend, debug, validate or review an existing FortiSOAR playbook export, to adapt a playbook for another client or tenant, or to wire sub-playbooks together. Do not use it to build or change FortiSOAR connectors (connector code, info.json, .tgz packages), for other SOAR platforms such as Splunk SOAR, Cortex XSOAR or Falcon Fusion, or for FortiSIEM rules and parsers outside a playbook.
 metadata:
-  version: "1.1.11"
+  version: "1.1.12"
   author: Jimit Patel
 ---
 
@@ -194,9 +194,9 @@ reasonable default can be inferred, proceed and state the assumption.
 A field that exists but is never filled produces a check that returns nothing
 and looks clean — this has silently disabled detections for months.
 
-- **FortiSIEM:** grep `reference/fortisiem_event_attributes.txt` (one name per line)
-  to confirm the **name**, then `reference/verified-attributes.md` to confirm the event type
-  actually **populates** it.
+- **FortiSIEM:** check `reference/verified-attributes.md` for the attributes each event
+  type actually **populates**. For any other attribute, do not guess the name: ask the
+  user for one raw event, or for a match in the attribute list if they have shared it.
 - **Any other source:** check the path against the real sample; for FortiAnalyzer
   use the connector's `list_log_fields` and see `reference/connector-responses.md`.
 - If you cannot confirm a field, give the user a one-row query to check it, and
@@ -399,7 +399,6 @@ asks to extend one of them.
 | `reference/email-ingestion.md` | any phishing or email playbook — what an IMAP / Exchange email alert holds, its Source values, and Exchange connector setup |
 | `reference/winrm-edl.md` | updating a firewall EDL text file on a Windows server through WinRM |
 | `reference/verified-attributes.md` | before filtering or grouping on a FortiSIEM attribute |
-| `reference/fortisiem_event_attributes.txt` | ~7,000 FortiSIEM attribute names, one per line — grep it, do not load it |
 | `reference/investigation-pattern.md` | investigate / triage use cases — detect, pivot, enrich, report |
 | `reference/reports.md` | PDF, HTML, Excel, CSV or other file output, and delivering it |
 | `reference/changelog.md` | release notes and a summary of how the rules were measured |
@@ -407,5 +406,5 @@ asks to extend one of them.
 
 Outside the skill, a separate tools repository
 (github.com/git-Jimit/fortisoar-playbook-tools) holds the checklist, the config
-harvest and the PDF engine as programs for users who want them. The skill never
-downloads or runs them.
+harvest and the PDF engine as programs for users who want them, and the full list
+of about 7,000 FortiSIEM attribute names. The skill never downloads or runs them.

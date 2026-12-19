@@ -2,6 +2,17 @@
 
 Newest first. Each entry records what was measured, not only what changed.
 
+## 1.1.12 — less text in the plugin (2026-12-19)
+
+- The plugin directory could not finish its automatic search of 1.1.11 and
+  asked for less text. The largest file, `fortisiem_event_attributes.txt`
+  (7,030 bare attribute names, over a fifth of all the text), is removed.
+- The same names, with display names, types and descriptions, stay available as
+  `fortisiem_event_attributes.csv` in the tools repository. Share that file
+  with Claude to check names against it.
+- `verified-attributes.md`, which lists what event types actually fill in,
+  stays. For any other attribute the skill asks for one raw event.
+
 ## 1.1.11 — single release (2026-12-19)
 
 - The repository now starts from this release, and earlier releases are
